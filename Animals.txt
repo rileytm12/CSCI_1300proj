@@ -1,0 +1,38 @@
+Name, biome, danger, drops, rarity
+//w=wetlands
+Crocodile, W, 6, Crocadile Meat, 95
+Green Tree Snake, WF, 2, Green Tree Snake Meat, 80
+Blue mackrel, W, 0, Blue Mackrel Meat, 60
+Snapper, W, 2, Snapper Meat, 50
+Longrtail tuna, W, 1, Longtail Tuna Meat, 30
+Heron, WP, 1, Bones, 15
+Platypus, W, 2, Platypus Meat, 1
+
+
+//p=plains
+Kangaroo, P, 5, Kangaroo Meat, 90
+Dingo, PF, 2, Dingo Meat, 75
+Tiger Snake, DP, 3, Tiger Snake Meat, 55
+Heron, WP, 1, Bones, 35
+Emu, P, 5, Emu Meat, 25
+Cassowary, P, 1, Casowary Meat, 1
+
+//d=desert
+Eastern Brown Snake, DF, 3, Eastern Brown Snake Meat, 80
+Tiger Snake, DP, 2, Tiger Snake Meat, 55
+Sand Goanna, D, 1, Sand Goanna Meat, 30
+Tasmanian Devil, D, 2, Tazmanian Devil Meat, 1
+
+//f=forest
+Dingo, PF, 2, Dingo Meat, 85
+Koala, F, 3, Koala Meat, 65
+Wombat, F, 2, Wombat Meat, 55
+Eastern Brown Snake, DF, 3, Eastern Brown Snake Meat, 40
+Sydney Funnel Web Spider, F, 2, String, 30
+Green Tree Snake, WF, 2, Green Tree Snake Meat, 15
+Flying Fox, F, 2, Bones, 1
+
+
+
+
+

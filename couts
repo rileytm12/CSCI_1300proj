@@ -1,0 +1,12 @@
+cout << "Welcome to Australia Craft!" << endl;
+cout << "Creators ↣ Tahn and Riley" << endl;
+cout << "Would you like to play? (y/n)" << endl;
+
+after yes they want to play
+cout << "G'day mate it seems you are stranded in the land down under you must find some help in order to escape. " << endl;
+cout << "To find help you must travel while being mindful of your hunger and energy. " << endl;
+cout << "Now go have a bloody good time exploring the wild outback!"
+
+
+cout << "How would you like to find tucker."  << endl;
+"How would you like to find food."

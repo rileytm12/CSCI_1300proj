@@ -1,0 +1,62 @@
+name, edibility, ammount
+
+animals more food
+make foraging easier
+
+Edible items
+
+// meats
+
+Crocadile Meat, 1, 80
+Green Tree Snake Meat, 1, 45
+Blue Mackrel Meat, 1, 35
+Snapper Meat, 1, 55
+Longtail Tuna Meat, 1, 40
+Platypus Meat, 1, 45
+Kangaroo Meat, 1, 75
+Dingo Meat, 1, 45
+Tiger Snake Meat, 1, 35
+Emu Meat, 1, 65
+Casowary Meat, 1, 40
+Eastern Brown Snake Meat, 1, 35
+Tiger Snake Meat, 1, 35
+Sand Goanna Meat, 1, 35
+Koala Meat, 1, 40
+Wombat Meat, 1, 35
+Flying Fox Meat, 1, 35
+Tazmanian Devil Meat, 1, 35
+
+// plants
+
+Bunch of Cranberries, 1, 20
+Water Spinach, 1, 25
+Sacred Lotus, 1, 20
+Cattails, 1, 30
+Seaweed, 1, 25
+Bunch of Asparagus, 1, 25
+Bunch of Elderberries, 1, 20
+Bunch of Rasberries, 1, 20
+Plantain, 1, 30
+Bunch of Blueberries, 1, 20
+Agave, 1, 30
+Bunch of Pine Nuts, 1, 20
+Yucca, 1, 35
+Prickly Pear, 1, 30
+Bamboo, 1, 35
+Bunch of Hazelnuts, 1, 20
+
+
+NonEdible items
+
+// items
+
+Sticks, 0, 0  // forraging
+Bones, 0, 0  // 
+String, 0, 0 // spider, worms
+
+// crafting
+
+Knife, 0, 0  // 1 Bones
+Bow and Arrow, 0, 0  // 1 Stick, 1 String
+Spear, 0, 0  // 2 Bones, 1 String
+Shelter, 0, 0  // 3 Sticks

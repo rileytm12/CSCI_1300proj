@@ -1,0 +1,37 @@
+plant_name, biome, drops, rarity
+
+//w=wetlands
+
+Cranbery Plant, WF, Bunch of Cranberries, 80
+Water Spinach plant, W, Water Spinach, 70
+Sacred Lotus plant, FW, Sacred Lotus, 50
+Cattail Plant, W, Cattails, 30
+Worms, WP, String, 20
+Seaweed Plant, W, Seaweed, 1
+
+//p=plains
+
+Asparagus Plant, P, Bunch of Asparagus, 80
+Elderberry plant, P, Bunch of Elderberries, 60
+Worms, WP, String, 50
+Rasberry plant, P, Bunch of Rasberries, 35
+Plantain plant, P, Plantain, 20
+Blueberry plant, PF, Bunch of Blueberries, 1
+
+
+//d=desert
+
+Agave Plant, D, Agave, 85
+Pine Nut Plant, D, Bunch of Pine Nuts, 65
+Yucca Plant, D, Yucca, 40
+Desert Worms, D, String, 30
+Prickly Pear Cactus, D, Prickly Pear, 1
+
+
+//f=forest
+
+Blueberry Plant, PF, Bunch of Blueberries, 70
+Cranbery Plant, WF, Bunch of Branberries, 45
+Bamboo Plant, F, Bamboo, 20
+Hazelnut Plant, F, Bunch of Hazelnuts, 5
+Sacred Lotus Plant, FW, Sacred Lotus, 1
